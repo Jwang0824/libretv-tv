@@ -2,26 +2,23 @@
   "payload": {
     "schema": 1,
     "product": "libretv-tv",
-    "version": "5.5.0",
-    "versionCode": 68,
-    "publishedAt": "2026-12-22",
+    "version": "5.5.1",
+    "versionCode": 69,
+    "publishedAt": "2026-12-26",
     "notes": [
-      "新增在线更新（设置 → 软件更新）：自动对 WorkBuddy 托管和 GitHub 两个地址并行测速，谁快用谁；一个失败自动换另一个。",
-      "更新清单用内置 ECDSA P-256 公钥验签，安装包下载后校验 SHA-256 和大小，不通过直接丢弃，不会装到被改过的包。",
-      "启动后静默检查更新（可在设置里关闭）：没更新/断网/超时都不提示；有新版本只在首页版本号旁标「有新版本 vX」，不自动下载、不自动安装。",
-      "下载可随时取消、可忽略某个版本；安装前需要按遥控器在系统确认框确认一次（普通应用无法静默安装）。",
-      "播放中按遥控器下键：左上角显示剧名和集数，右上角新增显示当前日期和时间（2026-12-22 周二 / 14:04:12）。",
-      "包含 5.4.1 修复：从观看记录点进去旧记录会自动按片名重新匹配来源和剧集，选集、换源、片尾自动下一集恢复正常。"
+      "观看记录自动更新剧集：从历史记录点进去会先向源站拉最新剧集表，不再停留在当时保存的集数（例如原来 12 集、剧集更新到 14 集后，点开即可选到 14 集）；拉取失败自动退回旧列表继续播。",
+      "首页退出防误触：按返回键先提示「再按一次返回键退出软件」，2 秒内再按一次才退出；设置板块内按返回先回设置首页。",
+      "设置界面重新分板块：点播源与导入、软件更新、播放与过滤、内容过滤、授权、关于与日志，点开后分别显示，不再一页堆到底。"
     ],
     "apk": {
       "name": "LibreTV-TV.apk",
       "urls": [
         "https://libretv-tv-update.app.workbuddy.host/LibreTV-TV.apk?sharecode=OLML2JICF6",
-        "https://github.com/Jwang0824/libretv-tv/releases/download/v5.5.0/LibreTV-TV.apk"
+        "https://github.com/Jwang0824/libretv-tv/releases/download/v5.5.1/LibreTV-TV.apk"
       ],
-      "size": 6083890,
-      "sha256": "8c298b51a5dca5903998c022e77388a6505045a056251b7a689733b1bd28737b"
+      "size": 6087986,
+      "sha256": "410fcb3f419597df09888c92a1d88a80aa374c256c4d5c18fd6f382015138d1b"
     }
   },
-  "sig": "MEQCIGKT0nTT6BylJGUL4wgksWUVXdHeGi84IISvTaqSJKaIAiB6jo+caKxDh5XN+JVji0bc2fjzZGk+DX9ZJb1RlKm7gA=="
+  "sig": "MEUCICDuxlis69GznG95ErdmLN+fY/1Af5j10JJhiZVgDqezAiEAp1a/5p5eX7jYAveC+Z+xoQjdWGcxAh3MdDG663rRiD4="
 }
