@@ -2,25 +2,24 @@
   "payload": {
     "schema": 1,
     "product": "libretv-tv",
-    "version": "5.7.0",
-    "versionCode": 72,
+    "version": "5.8.0",
+    "versionCode": 73,
     "publishedAt": "2026-12-26",
     "notes": [
-      "新增点播弹幕：按「片名 + 集数」自动匹配 B 站公开弹幕，滚动 / 顶部 / 底部弹幕叠加显示，匹配不到就不显示（不乱配）。播放中面板新增「弹幕」按钮；设置 → 播放与过滤 → 弹幕设置 可调开关、透明度、字号、显示区域、速度、屏蔽词。",
-      "电视直播界面改版：进入直播直接开播并弹出左侧频道列表浮层——左列分类（我的收藏 / 央视频道 / 卫视频道 / 电影频道 / 数字频道 / 儿童频道 / 地方频道 / 综艺频道 / 纪录频道…按直播源分组自动归类），右列带编号的频道，当前频道高亮，右上角显示时间；按返回关闭列表继续看，再按两次返回退出直播。",
-      "直播操作：按 OK 打开频道列表换台，面板里的「频道」按钮也能打开；频道浮层里把光标移到频道上按【菜单键】可收藏 / 取消收藏（我的收藏）；直播播不了自动换下一条线路。",
-      "内置 3 个直播源：live.zbds.top 的 iptv4.m3u 和 iptv4.txt，以及 lemonTV（gh-proxy 加速的 iptv-fe.m3u）；设置 → 播放与过滤 → 直播源设置 可增删自己的 M3U / TXT 地址。",
-      "（含 5.6.0 全部内容：卡片搜索、剧集筛选与倒序焦点修复、1.5 倍速卡顿优化、关电视后台静音等）"
+      "弹幕修复：之前 B 站搜索会话缺 buvid4 导致永远 0 结果；现在依次从 爱奇艺 / 腾讯视频 / B 站 三个源匹配（爱奇艺按「片名第N集」精确对集，腾讯视频按剧集顺序对集），找到即显示；都没收录时提示「这一集没找到弹幕」，不再静默无反应。",
+      "直播修复：直播源文本解析时换行被吞掉导致频道数为 0；旧版存下的失效默认源（fanmingming / iptv-org）自动换成内置的 zbds + lemonTV 三个源；多个直播源并行拉取、超时放宽到 20 秒。",
+      "直播频道播不了会自动换下一条线路，全不行再自动换同分类下一个频道（连续 5 个都不行才回直播页）。",
+      "弹幕流畅度：弹幕层改用屏幕帧同步（Choreographer）驱动，透明度改走画笔 alpha 不做整层离屏合成，文字描边改阴影一次绘制，滚动更跟手不卡顿。"
     ],
     "apk": {
       "name": "Juying-TV.apk",
       "urls": [
         "https://libretv-tv-update.app.workbuddy.host/Juying-TV.apk?sharecode=OLML2JICF6",
-        "https://github.com/Jwang0824/libretv-tv/releases/download/v5.7.0/Juying-TV.apk"
+        "https://github.com/Jwang0824/libretv-tv/releases/download/v5.8.0/Juying-TV.apk"
       ],
-      "size": 6247730,
-      "sha256": "42ca7e7b3674355aefc282d96580d8fab65c53d3c517bc5a2e05b1b9b0ed578e"
+      "size": 6255922,
+      "sha256": "1c10f2c096f056d834e137b3bfe7946b3d33391a392461800b4f8caf2221f4f2"
     }
   },
-  "sig": "MEUCIAhEYxagWwqSAcKpYuS7CiVJoziGqaD1p7kUX8+7/2YiAiEAqv877YSV7Wa/aFSVvr3zDz2aVPCrXLRhdckl2m/Gtp4="
+  "sig": "MEUCIQCvR8Vuy41ps7/Ru5ZeNFmVor6gUa9bwusIrmYGX0lw+wIgXphCOFnQxIrrjMdPxViYS5aZJVmA0NtcARXn5Nok4gI="
 }
