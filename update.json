@@ -2,21 +2,21 @@
   "payload": {
     "schema": 1,
     "product": "libretv-tv",
-    "version": "5.8.4",
-    "versionCode": 77,
+    "version": "5.8.5",
+    "versionCode": 78,
     "publishedAt": "2026-12-26",
     "notes": [
-      "弹幕表情折中支持：平台常见的文字表情（[捂脸] [doge] [赞] [笑哭] [爱心] 等约 80 个）自动替换成系统 emoji 显示，不再显示成方括号文字；平台图片表情/高级代码弹幕仍跳过。"
+      "修复弹幕深色字看不清：按人眼亮度重算弹幕颜色，纯黑/极深色直接改白色，深蓝/深紫/深灰/深红等按比例提亮到可读亮度（保留色相），亮色弹幕保持原样。"
     ],
     "apk": {
       "name": "Juying-TV.apk",
       "urls": [
         "https://libretv-tv-update.app.workbuddy.host/Juying-TV.apk?sharecode=OLML2JICF6",
-        "https://github.com/Jwang0824/libretv-tv/releases/download/v5.8.4/Juying-TV.apk"
+        "https://github.com/Jwang0824/libretv-tv/releases/download/v5.8.5/Juying-TV.apk"
       ],
       "size": 6251826,
-      "sha256": "a10f41ee11f624c95d2d73bd5ec28490dc598f0c439148a0ca8f4f28321ed42f"
+      "sha256": "86ed9df99cd9e978742cf8c54497680d34de99393b9f4d28e216d2886a5fe942"
     }
   },
-  "sig": "MEYCIQDSnzIC/cSIN4i3r1osqDOCGLDSY41HYmmUM7JaJHUsYwIhAPpZLYKimCABbU3LIhkOSIb9Zj3tO0dvhw4R34Dc8Eql"
+  "sig": "MEQCIFaFeZjGRkdyMfk2dk0YPBy6obvoHwqlLbSQUUTzwbdjAiAqMiFpmq8appZ53JLGRNCZc2Webd9d/3d5qjgYR40jYw=="
 }
