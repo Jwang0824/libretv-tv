@@ -2,23 +2,24 @@
   "payload": {
     "schema": 1,
     "product": "libretv-tv",
-    "version": "5.5.1",
-    "versionCode": 69,
+    "version": "5.5.2",
+    "versionCode": 70,
     "publishedAt": "2026-12-26",
     "notes": [
-      "观看记录自动更新剧集：从历史记录点进去会先向源站拉最新剧集表，不再停留在当时保存的集数（例如原来 12 集、剧集更新到 14 集后，点开即可选到 14 集）；拉取失败自动退回旧列表继续播。",
-      "首页退出防误触：按返回键先提示「再按一次返回键退出软件」，2 秒内再按一次才退出；设置板块内按返回先回设置首页。",
-      "设置界面重新分板块：点播源与导入、软件更新、播放与过滤、内容过滤、授权、关于与日志，点开后分别显示，不再一页堆到底。"
+      "品牌更换：软件更名为「聚影」，图标换成作者 Julian 的麒麟标识（腹部电路框为电视播放符号），不再使用 LibreTV 名称与图标。",
+      "自动检测更新：启动后自动检查，运行中每 6 小时再查一次；发现新版本弹框询问「立即升级 / 稍后再说 / 忽略此版本」，不用再手动点检查。",
+      "首页新增「继续观看」提示（左上角）：显示上次看到的剧集与进度，按遥控器菜单键直接续播，或选中提示按 OK。",
+      "设置首页 6 个板块改为上 3 下 3 的大按键，一屏放得下。"
     ],
     "apk": {
-      "name": "LibreTV-TV.apk",
+      "name": "Juying-TV.apk",
       "urls": [
-        "https://libretv-tv-update.app.workbuddy.host/LibreTV-TV.apk?sharecode=OLML2JICF6",
-        "https://github.com/Jwang0824/libretv-tv/releases/download/v5.5.1/LibreTV-TV.apk"
+        "https://libretv-tv-update.app.workbuddy.host/Juying-TV.apk?sharecode=OLML2JICF6",
+        "https://github.com/Jwang0824/libretv-tv/releases/download/v5.5.2/Juying-TV.apk"
       ],
-      "size": 6087986,
-      "sha256": "410fcb3f419597df09888c92a1d88a80aa374c256c4d5c18fd6f382015138d1b"
+      "size": 6223154,
+      "sha256": "6f367d763361f6005b75f89589a6b46bfa541f50c941fb803f0400f5c4f5d1ce"
     }
   },
-  "sig": "MEUCICDuxlis69GznG95ErdmLN+fY/1Af5j10JJhiZVgDqezAiEAp1a/5p5eX7jYAveC+Z+xoQjdWGcxAh3MdDG663rRiD4="
+  "sig": "MEUCIQDpnzVrZBFuO0dqrbD2CddTCvFACsNN3nqpDeyj8XZ7wAIgRDZJcfAXxCRYILtv0zuwu0ciuMlMiXtMz/DvtGXBaB4="
 }
