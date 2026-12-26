@@ -2,24 +2,27 @@
   "payload": {
     "schema": 1,
     "product": "libretv-tv",
-    "version": "5.5.2",
-    "versionCode": 70,
+    "version": "5.6.0",
+    "versionCode": 71,
     "publishedAt": "2026-12-26",
     "notes": [
-      "品牌更换：软件更名为「聚影」，图标换成作者 Julian 的麒麟标识（腹部电路框为电视播放符号），不再使用 LibreTV 名称与图标。",
-      "自动检测更新：启动后自动检查，运行中每 6 小时再查一次；发现新版本弹框询问「立即升级 / 稍后再说 / 忽略此版本」，不用再手动点检查。",
-      "首页新增「继续观看」提示（左上角）：显示上次看到的剧集与进度，按遥控器菜单键直接续播，或选中提示按 OK。",
-      "设置首页 6 个板块改为上 3 下 3 的大按键，一屏放得下。"
+      "新增电视直播：首页点「直播」，内置央视 / 卫视频道列表（央视、卫视自动分类，只收 m3u8 的频道），支持多条线路自动换线；可到「直播源」换成自己的 M3U / TXT 地址。",
+      "搜索结果改成卡片式网格（海报 + 片名 + 年份/类型/来源数），不再是一行一条的列表。",
+      "剧集选择重做：小按键 8 列左右排开；筛选改为「全部(集数)」+ 1-20 / 21-40 / 41-60…（按集数自动分段，20 集以内只有全部），正序/倒序按钮并入筛选行。",
+      "修复倒序时打开剧集光标跳到最底下：倒序时焦点落回最上面第一个按键。",
+      "首页「继续观看」提示 8 秒后自动收起，不再一直挂在左上角（菜单键续播仍可用）。",
+      "1.5 倍速容易卡顿优化：音频变速改走系统 AudioTrack playbackParams（不再用 CPU 软变速），并开启硬解失败自动退回软解。",
+      "电视关机 / 切走后台时自动关闭并释放播放器，不再出现关屏后还在后台出声的情况。"
     ],
     "apk": {
       "name": "Juying-TV.apk",
       "urls": [
         "https://libretv-tv-update.app.workbuddy.host/Juying-TV.apk?sharecode=OLML2JICF6",
-        "https://github.com/Jwang0824/libretv-tv/releases/download/v5.5.2/Juying-TV.apk"
+        "https://github.com/Jwang0824/libretv-tv/releases/download/v5.6.0/Juying-TV.apk"
       ],
-      "size": 6223154,
-      "sha256": "6f367d763361f6005b75f89589a6b46bfa541f50c941fb803f0400f5c4f5d1ce"
+      "size": 6227250,
+      "sha256": "3c795e98784f79343f30d47cc0ae2a68c3ed773c6e125fdd380207276fc79a55"
     }
   },
-  "sig": "MEUCIQDpnzVrZBFuO0dqrbD2CddTCvFACsNN3nqpDeyj8XZ7wAIgRDZJcfAXxCRYILtv0zuwu0ciuMlMiXtMz/DvtGXBaB4="
+  "sig": "MEYCIQDedTkOsDBAfRmLeH1IRPvPo+s0Cfss9CG3NhafS3vgogIhAJ/OmyzOEjfJCLJmV/VCD+2Zii3tXT30e5M3AaYEfJqW"
 }
