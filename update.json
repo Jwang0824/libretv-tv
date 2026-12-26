@@ -2,24 +2,26 @@
   "payload": {
     "schema": 1,
     "product": "libretv-tv",
-    "version": "5.8.0",
-    "versionCode": 73,
+    "version": "5.8.1",
+    "versionCode": 74,
     "publishedAt": "2026-12-26",
     "notes": [
-      "弹幕修复：之前 B 站搜索会话缺 buvid4 导致永远 0 结果；现在依次从 爱奇艺 / 腾讯视频 / B 站 三个源匹配（爱奇艺按「片名第N集」精确对集，腾讯视频按剧集顺序对集），找到即显示；都没收录时提示「这一集没找到弹幕」，不再静默无反应。",
-      "直播修复：直播源文本解析时换行被吞掉导致频道数为 0；旧版存下的失效默认源（fanmingming / iptv-org）自动换成内置的 zbds + lemonTV 三个源；多个直播源并行拉取、超时放宽到 20 秒。",
-      "直播频道播不了会自动换下一条线路，全不行再自动换同分类下一个频道（连续 5 个都不行才回直播页）。",
-      "弹幕流畅度：弹幕层改用屏幕帧同步（Choreographer）驱动，透明度改走画笔 alpha 不做整层离屏合成，文字描边改阴影一次绘制，滚动更跟手不卡顿。"
+      "直播提速与稳定：起播改为「记住上次播通的线路秒开」；没有记录时全频道并行探测（最多 36 个频道同时试，每台试前 3 条线路并真抓一小段分片验证），挑能播的立刻起播；直播源换成更快的镜像并加上 Gather 聚合源（共 4 个源并行拉，最多等 10 秒）。",
+      "直播播不了自动换台：某频道线路全挂后不再一台台干等，而是把该频道拉黑、并行探测直接换到一个能播的频道（换线不再弹 toast 刷屏）；连续 10 个频道都不行才回直播页并提示换源。",
+      "修复「退出直播 → 看一段点播 → 再点直播没反应」：进直播时没把页面状态切回直播页，探测回调直接返回。",
+      "选集按钮：长集名（综艺的集名/日期/先导片上等）不再截成 5 个字，按长度自动换列数（5~6 列）并两行显示全名；纯「第N集」仍 8 列显示数字；「第N期上/下」这类不再只显示数字。",
+      "弹幕新增优酷源：搜索「片名 第N集」拿优酷 vid，走优酷 MTOP 弹幕接口按分钟分片拉取（与爱奇艺/腾讯视频/B站 一起依次匹配；优酷只收录了剧集/电影类，综艺在优酷本身就是剪辑片段，对不上集）。",
+      "腾讯综艺弹幕：综艺不再一律跳过，改为按「集名」去匹配腾讯官方分集标题（如 第1期上 / 先导片上 / 沙滩小黑脚…）；对不上就不出弹幕，不会错位。"
     ],
     "apk": {
       "name": "Juying-TV.apk",
       "urls": [
         "https://libretv-tv-update.app.workbuddy.host/Juying-TV.apk?sharecode=OLML2JICF6",
-        "https://github.com/Jwang0824/libretv-tv/releases/download/v5.8.0/Juying-TV.apk"
+        "https://github.com/Jwang0824/libretv-tv/releases/download/v5.8.1/Juying-TV.apk"
       ],
-      "size": 6255922,
-      "sha256": "1c10f2c096f056d834e137b3bfe7946b3d33391a392461800b4f8caf2221f4f2"
+      "size": 6260018,
+      "sha256": "9a2e7113fc28aba3fe4e86e92ca3fab25a3e408b99e8ac4d5528cd2a502a305f"
     }
   },
-  "sig": "MEUCIQCvR8Vuy41ps7/Ru5ZeNFmVor6gUa9bwusIrmYGX0lw+wIgXphCOFnQxIrrjMdPxViYS5aZJVmA0NtcARXn5Nok4gI="
+  "sig": "MEUCIQDwpP7aww2dmB16VZURG6DRmypZihxy+2w+JD8RJfAr2wIgVvQHLU8aAiwljVtaAoRnQLfLAT6mFNJVMhR7il8PkjM="
 }
