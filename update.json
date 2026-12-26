@@ -2,27 +2,25 @@
   "payload": {
     "schema": 1,
     "product": "libretv-tv",
-    "version": "5.6.0",
-    "versionCode": 71,
+    "version": "5.7.0",
+    "versionCode": 72,
     "publishedAt": "2026-12-26",
     "notes": [
-      "新增电视直播：首页点「直播」，内置央视 / 卫视频道列表（央视、卫视自动分类，只收 m3u8 的频道），支持多条线路自动换线；可到「直播源」换成自己的 M3U / TXT 地址。",
-      "搜索结果改成卡片式网格（海报 + 片名 + 年份/类型/来源数），不再是一行一条的列表。",
-      "剧集选择重做：小按键 8 列左右排开；筛选改为「全部(集数)」+ 1-20 / 21-40 / 41-60…（按集数自动分段，20 集以内只有全部），正序/倒序按钮并入筛选行。",
-      "修复倒序时打开剧集光标跳到最底下：倒序时焦点落回最上面第一个按键。",
-      "首页「继续观看」提示 8 秒后自动收起，不再一直挂在左上角（菜单键续播仍可用）。",
-      "1.5 倍速容易卡顿优化：音频变速改走系统 AudioTrack playbackParams（不再用 CPU 软变速），并开启硬解失败自动退回软解。",
-      "电视关机 / 切走后台时自动关闭并释放播放器，不再出现关屏后还在后台出声的情况。"
+      "新增点播弹幕：按「片名 + 集数」自动匹配 B 站公开弹幕，滚动 / 顶部 / 底部弹幕叠加显示，匹配不到就不显示（不乱配）。播放中面板新增「弹幕」按钮；设置 → 播放与过滤 → 弹幕设置 可调开关、透明度、字号、显示区域、速度、屏蔽词。",
+      "电视直播界面改版：进入直播直接开播并弹出左侧频道列表浮层——左列分类（我的收藏 / 央视频道 / 卫视频道 / 电影频道 / 数字频道 / 儿童频道 / 地方频道 / 综艺频道 / 纪录频道…按直播源分组自动归类），右列带编号的频道，当前频道高亮，右上角显示时间；按返回关闭列表继续看，再按两次返回退出直播。",
+      "直播操作：按 OK 打开频道列表换台，面板里的「频道」按钮也能打开；频道浮层里把光标移到频道上按【菜单键】可收藏 / 取消收藏（我的收藏）；直播播不了自动换下一条线路。",
+      "内置 3 个直播源：live.zbds.top 的 iptv4.m3u 和 iptv4.txt，以及 lemonTV（gh-proxy 加速的 iptv-fe.m3u）；设置 → 播放与过滤 → 直播源设置 可增删自己的 M3U / TXT 地址。",
+      "（含 5.6.0 全部内容：卡片搜索、剧集筛选与倒序焦点修复、1.5 倍速卡顿优化、关电视后台静音等）"
     ],
     "apk": {
       "name": "Juying-TV.apk",
       "urls": [
         "https://libretv-tv-update.app.workbuddy.host/Juying-TV.apk?sharecode=OLML2JICF6",
-        "https://github.com/Jwang0824/libretv-tv/releases/download/v5.6.0/Juying-TV.apk"
+        "https://github.com/Jwang0824/libretv-tv/releases/download/v5.7.0/Juying-TV.apk"
       ],
-      "size": 6227250,
-      "sha256": "3c795e98784f79343f30d47cc0ae2a68c3ed773c6e125fdd380207276fc79a55"
+      "size": 6247730,
+      "sha256": "42ca7e7b3674355aefc282d96580d8fab65c53d3c517bc5a2e05b1b9b0ed578e"
     }
   },
-  "sig": "MEYCIQDedTkOsDBAfRmLeH1IRPvPo+s0Cfss9CG3NhafS3vgogIhAJ/OmyzOEjfJCLJmV/VCD+2Zii3tXT30e5M3AaYEfJqW"
+  "sig": "MEUCIAhEYxagWwqSAcKpYuS7CiVJoziGqaD1p7kUX8+7/2YiAiEAqv877YSV7Wa/aFSVvr3zDz2aVPCrXLRhdckl2m/Gtp4="
 }
