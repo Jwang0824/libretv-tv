@@ -2,22 +2,21 @@
   "payload": {
     "schema": 1,
     "product": "libretv-tv",
-    "version": "5.8.3",
-    "versionCode": 76,
+    "version": "5.8.4",
+    "versionCode": 77,
     "publishedAt": "2026-12-26",
     "notes": [
-      "修复从观看记录/任意点播进播放后按「选集」面板空白的问题：面板里选集列表的滚动区高度被算成 0，整块剧集网格看不见（只剩顶部两个筛选按钮）；已改为显式高度。",
-      "长视频后半段没弹幕修复：优酷弹幕原来只拉前 50 分钟（120 个 1 分钟分片上限已放开）、爱奇艺只拉前 120 分钟、腾讯只拉前 120 分钟；现在分别放宽到 120 / 240 / 160 分钟，并发线程和等待时间也相应加大（《不良人之天罡》这类长片后半段有弹幕了）。"
+      "弹幕表情折中支持：平台常见的文字表情（[捂脸] [doge] [赞] [笑哭] [爱心] 等约 80 个）自动替换成系统 emoji 显示，不再显示成方括号文字；平台图片表情/高级代码弹幕仍跳过。"
     ],
     "apk": {
       "name": "Juying-TV.apk",
       "urls": [
         "https://libretv-tv-update.app.workbuddy.host/Juying-TV.apk?sharecode=OLML2JICF6",
-        "https://github.com/Jwang0824/libretv-tv/releases/download/v5.8.3/Juying-TV.apk"
+        "https://github.com/Jwang0824/libretv-tv/releases/download/v5.8.4/Juying-TV.apk"
       ],
-      "size": 6247730,
-      "sha256": "7365bbc34fac688ca53397dc407b07e4f49692b6fac92526bb57a0c68df5ffe7"
+      "size": 6251826,
+      "sha256": "a10f41ee11f624c95d2d73bd5ec28490dc598f0c439148a0ca8f4f28321ed42f"
     }
   },
-  "sig": "MEUCIQDS4W1xK7GYNcw59qxz1idzzyffNQLXVsdGXUVmwTyZfAIgVf6qSulBaFgkCjr+6csLDDsz1SrKeEThCe1ihcF/2O0="
+  "sig": "MEYCIQDSnzIC/cSIN4i3r1osqDOCGLDSY41HYmmUM7JaJHUsYwIhAPpZLYKimCABbU3LIhkOSIb9Zj3tO0dvhw4R34Dc8Eql"
 }
