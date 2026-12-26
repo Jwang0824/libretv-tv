@@ -2,21 +2,22 @@
   "payload": {
     "schema": 1,
     "product": "libretv-tv",
-    "version": "5.8.5",
-    "versionCode": 78,
+    "version": "5.8.6",
+    "versionCode": 79,
     "publishedAt": "2026-12-26",
     "notes": [
-      "修复弹幕深色字看不清：按人眼亮度重算弹幕颜色，纯黑/极深色直接改白色，深蓝/深紫/深灰/深红等按比例提亮到可读亮度（保留色相），亮色弹幕保持原样。"
+      "修复部分电视上弹幕全部变成黑色看不清：不再用 setShadowLayer 画描边阴影（部分电视 GPU 会把它整段画成阴影的黑色），改成「黑色描边 + 彩色字」两遍绘制，颜色在所有机型上都能正常显示。",
+      "同时修复弹幕透明度：打开面板时弹幕降透明，现在能真正按设置百分比变淡（之前 setColor 会把 alpha 冲掉）。"
     ],
     "apk": {
       "name": "Juying-TV.apk",
       "urls": [
         "https://libretv-tv-update.app.workbuddy.host/Juying-TV.apk?sharecode=OLML2JICF6",
-        "https://github.com/Jwang0824/libretv-tv/releases/download/v5.8.5/Juying-TV.apk"
+        "https://github.com/Jwang0824/libretv-tv/releases/download/v5.8.6/Juying-TV.apk"
       ],
       "size": 6251826,
-      "sha256": "86ed9df99cd9e978742cf8c54497680d34de99393b9f4d28e216d2886a5fe942"
+      "sha256": "d5d100c8c561026dbc78e23bf20968ded1fa2abc9be8ea396bd8194dcb027293"
     }
   },
-  "sig": "MEQCIFaFeZjGRkdyMfk2dk0YPBy6obvoHwqlLbSQUUTzwbdjAiAqMiFpmq8appZ53JLGRNCZc2Webd9d/3d5qjgYR40jYw=="
+  "sig": "MEUCIQC04lRTNUk3VSWVffd3cH7tws04k2Ost/r5WicTEpXNpwIgQ/8BIXWxir7zzrO4NV6QwGm/n0ns936+L4u17M7gTOs="
 }
