@@ -2,23 +2,25 @@
   "payload": {
     "schema": 1,
     "product": "libretv-tv",
-    "version": "5.8.10",
-    "versionCode": 83,
+    "version": "5.8.11",
+    "versionCode": 84,
     "publishedAt": "2026-12-27",
     "notes": [
-      "修复《甄嬛传》等老剧优酷弹幕读取失败（报「优酷:选集里没找到第N集」）：优酷播放页新版选集数据字段顺序变了（插入音轨等字段），旧匹配整段失配；现改为不受字段顺序影响的解析，并从 PC 播放页取全集（覆盖 76 集，移动页只给前 50 集）。",
-      "修复《马大帅》等老剧匹配不到弹幕：支持片名别名按季对应——《马大帅2003》↔爱奇艺《马大帅1》、《马大帅第一部》↔《马大帅1》，集号必须一致；并放宽爱奇艺老剧 8 位 tvid 的过滤（之前按 10 位以上过滤被漏掉）。",
-      "优酷选集锚点过滤掉「片花/精彩/混剪」类剪辑视频，避免拿到片花页没有剧集列表。"
+      "修复详情页切换线路会自动播放第一集：详情页点「线路 2」现在只切换线路并刷新剧集列表（焦点留在该线路按钮），只有播放中通过换源/线路浮层切换才会接着播。",
+      "搜片后显示每个片源的清晰度（照电脑版画质探测移植）：结果卡片右上角显示该片最高档位（4K / 2K / 1080P / 720P / 540P / 480P…），详情页每个来源按钮、每条线路按钮以及播放中「选择来源/选择线路」都带各自清晰度；播放后按解码实测分辨率回填更正。",
+      "首页「继续观看」提示增加圆形倒计时进度环：随 8 秒剩余时间顺时针缩短，聚焦时暂停、移开继续，走完自动收起。",
+      "设置新增「重置软件」：一键恢复全部默认设置，清空点播源/订阅、观看记录、搜索记录、图片与片段缓存等；授权保留不用重输，确认后自动重启（设置首页和「关于与日志」里都有入口）。",
+      "新增授权到期提醒：授权剩余 7 天以内（含今天到期）时，每次打开软件弹出一次提醒框，显示剩余天数和到期日，点「知道了」关闭；永久授权不提醒。"
     ],
     "apk": {
       "name": "Juying-TV.apk",
       "urls": [
         "https://libretv-tv-update.app.workbuddy.host/Juying-TV.apk?sharecode=OLML2JICF6",
-        "https://github.com/Jwang0824/libretv-tv/releases/download/v5.8.10/Juying-TV.apk"
+        "https://github.com/Jwang0824/libretv-tv/releases/download/v5.8.11/Juying-TV.apk"
       ],
-      "size": 6251826,
-      "sha256": "976026d2b610b6dcee3ffbb2ba3bd12c73f0002850a3e875b68a104b4a132348"
+      "size": 6264114,
+      "sha256": "321a129f592f9c40a87fa2f3f901b0e33e9fb826da805b7a2264334922b21f1f"
     }
   },
-  "sig": "MEYCIQCulKCt5N7P4kb8QIU0g+KzTMwS6Y0mO9PeX+vDQoEwSgIhALnZl7QecWgOwhfZVNq2XWFy9pwkrd+P/sV+JJGPOFRj"
+  "sig": "MEUCIQChLPJcCRrh4kAIkEEQlvDrHJLNp8ZO0x43Sy9aObn3UwIgWwTRFJKAfORlVvjLJYtnVCoezOSgZxonc+ySirz5xvA="
 }
