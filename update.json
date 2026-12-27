@@ -2,22 +2,21 @@
   "payload": {
     "schema": 1,
     "product": "libretv-tv",
-    "version": "5.8.6",
-    "versionCode": 79,
-    "publishedAt": "2026-12-26",
+    "version": "5.8.10",
+    "versionCode": 83,
+    "publishedAt": "2026-12-27",
     "notes": [
-      "修复部分电视上弹幕全部变成黑色看不清：不再用 setShadowLayer 画描边阴影（部分电视 GPU 会把它整段画成阴影的黑色），改成「黑色描边 + 彩色字」两遍绘制，颜色在所有机型上都能正常显示。",
-      "同时修复弹幕透明度：打开面板时弹幕降透明，现在能真正按设置百分比变淡（之前 setColor 会把 alpha 冲掉）。"
+      "修正 5.8.9 别名匹配只对季不对集的问题：爱奇艺别名命中时同时校验集号必须一致（《马大帅2003》第27集 → 《马大帅1第27集》，不再错配成第1集）。"
     ],
     "apk": {
       "name": "Juying-TV.apk",
       "urls": [
         "https://libretv-tv-update.app.workbuddy.host/Juying-TV.apk?sharecode=OLML2JICF6",
-        "https://github.com/Jwang0824/libretv-tv/releases/download/v5.8.6/Juying-TV.apk"
+        "https://github.com/Jwang0824/libretv-tv/releases/download/v5.8.10/Juying-TV.apk"
       ],
       "size": 6251826,
-      "sha256": "d5d100c8c561026dbc78e23bf20968ded1fa2abc9be8ea396bd8194dcb027293"
+      "sha256": "976026d2b610b6dcee3ffbb2ba3bd12c73f0002850a3e875b68a104b4a132348"
     }
   },
-  "sig": "MEUCIQC04lRTNUk3VSWVffd3cH7tws04k2Ost/r5WicTEpXNpwIgQ/8BIXWxir7zzrO4NV6QwGm/n0ns936+L4u17M7gTOs="
+  "sig": "MEQCIHbb46tw+uHJz2iUGuUpFKv5kURHxZC/To86FX81+K6tAiBxtzilGkjo3p7AMtZklaOseI3QNBZkdbsQTNTK4uNYjg=="
 }
