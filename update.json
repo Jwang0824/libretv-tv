@@ -6,7 +6,9 @@
     "versionCode": 83,
     "publishedAt": "2026-12-27",
     "notes": [
-      "修正 5.8.9 别名匹配只对季不对集的问题：爱奇艺别名命中时同时校验集号必须一致（《马大帅2003》第27集 → 《马大帅1第27集》，不再错配成第1集）。"
+      "修复《甄嬛传》等老剧优酷弹幕读取失败（报「优酷:选集里没找到第N集」）：优酷播放页新版选集数据字段顺序变了（插入音轨等字段），旧匹配整段失配；现改为不受字段顺序影响的解析，并从 PC 播放页取全集（覆盖 76 集，移动页只给前 50 集）。",
+      "修复《马大帅》等老剧匹配不到弹幕：支持片名别名按季对应——《马大帅2003》↔爱奇艺《马大帅1》、《马大帅第一部》↔《马大帅1》，集号必须一致；并放宽爱奇艺老剧 8 位 tvid 的过滤（之前按 10 位以上过滤被漏掉）。",
+      "优酷选集锚点过滤掉「片花/精彩/混剪」类剪辑视频，避免拿到片花页没有剧集列表。"
     ],
     "apk": {
       "name": "Juying-TV.apk",
@@ -18,5 +20,5 @@
       "sha256": "976026d2b610b6dcee3ffbb2ba3bd12c73f0002850a3e875b68a104b4a132348"
     }
   },
-  "sig": "MEQCIHbb46tw+uHJz2iUGuUpFKv5kURHxZC/To86FX81+K6tAiBxtzilGkjo3p7AMtZklaOseI3QNBZkdbsQTNTK4uNYjg=="
+  "sig": "MEYCIQCulKCt5N7P4kb8QIU0g+KzTMwS6Y0mO9PeX+vDQoEwSgIhALnZl7QecWgOwhfZVNq2XWFy9pwkrd+P/sV+JJGPOFRj"
 }
