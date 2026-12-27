@@ -2,25 +2,21 @@
   "payload": {
     "schema": 1,
     "product": "libretv-tv",
-    "version": "5.8.11",
-    "versionCode": 84,
+    "version": "5.8.12",
+    "versionCode": 85,
     "publishedAt": "2026-12-27",
     "notes": [
-      "修复详情页切换线路会自动播放第一集：详情页点「线路 2」现在只切换线路并刷新剧集列表（焦点留在该线路按钮），只有播放中通过换源/线路浮层切换才会接着播。",
-      "搜片后显示每个片源的清晰度（照电脑版画质探测移植）：结果卡片右上角显示该片最高档位（4K / 2K / 1080P / 720P / 540P / 480P…），详情页每个来源按钮、每条线路按钮以及播放中「选择来源/选择线路」都带各自清晰度；播放后按解码实测分辨率回填更正。",
-      "首页「继续观看」提示增加圆形倒计时进度环：随 8 秒剩余时间顺时针缩短，聚焦时暂停、移开继续，走完自动收起。",
-      "设置新增「重置软件」：一键恢复全部默认设置，清空点播源/订阅、观看记录、搜索记录、图片与片段缓存等；授权保留不用重输，确认后自动重启（设置首页和「关于与日志」里都有入口）。",
-      "新增授权到期提醒：授权剩余 7 天以内（含今天到期）时，每次打开软件弹出一次提醒框，显示剩余天数和到期日，点「知道了」关闭；永久授权不提醒。"
+      "修复横版海报被裁成一条竖图的问题：片源给的是横版横幅/剧照时（如《疾风劲草》），卡片和详情页改为完整显示并留黑边，不再 CENTER_CROP 裁成看不清的竖条；竖版海报仍按原样铺满。"
     ],
     "apk": {
       "name": "Juying-TV.apk",
       "urls": [
         "https://libretv-tv-update.app.workbuddy.host/Juying-TV.apk?sharecode=OLML2JICF6",
-        "https://github.com/Jwang0824/libretv-tv/releases/download/v5.8.11/Juying-TV.apk"
+        "https://github.com/Jwang0824/libretv-tv/releases/download/v5.8.12/Juying-TV.apk"
       ],
       "size": 6264114,
-      "sha256": "321a129f592f9c40a87fa2f3f901b0e33e9fb826da805b7a2264334922b21f1f"
+      "sha256": "bdb7dbbf708adc8006ec3325c5f96fdc2e9274ef22cb968eb57c7dc1a42043bc"
     }
   },
-  "sig": "MEUCIQChLPJcCRrh4kAIkEEQlvDrHJLNp8ZO0x43Sy9aObn3UwIgWwTRFJKAfORlVvjLJYtnVCoezOSgZxonc+ySirz5xvA="
+  "sig": "MEUCIQDXWJ1KKVcJh7i6rQRU2f7dAsKLi0sv+78I3r9UtDVfPQIgHo6NaEJ7hoyNyT518WnjdxqbmjmUuoO+j0EJ5tYY/fs="
 }
