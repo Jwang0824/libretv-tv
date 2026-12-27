@@ -2,21 +2,22 @@
   "payload": {
     "schema": 1,
     "product": "libretv-tv",
-    "version": "5.8.12",
-    "versionCode": 85,
+    "version": "5.8.13",
+    "versionCode": 86,
     "publishedAt": "2026-12-27",
     "notes": [
-      "修复横版海报被裁成一条竖图的问题：片源给的是横版横幅/剧照时（如《疾风劲草》），卡片和详情页改为完整显示并留黑边，不再 CENTER_CROP 裁成看不清的竖条；竖版海报仍按原样铺满。"
+      "修复搜索结果卡片海报变成一条超长竖条的问题：海报容器被设成按内容撑高，横版图（如《疾风劲草》720P 横幅）按原始像素高度把整张卡片拉得老长还裁掉大半；现改为固定卡片尺寸。",
+      "横版海报/剧照不再 CENTER_CROP 裁成竖条，改为完整居中显示留黑边；竖版海报保持原样铺满。"
     ],
     "apk": {
       "name": "Juying-TV.apk",
       "urls": [
         "https://libretv-tv-update.app.workbuddy.host/Juying-TV.apk?sharecode=OLML2JICF6",
-        "https://github.com/Jwang0824/libretv-tv/releases/download/v5.8.12/Juying-TV.apk"
+        "https://github.com/Jwang0824/libretv-tv/releases/download/v5.8.13/Juying-TV.apk"
       ],
       "size": 6264114,
-      "sha256": "bdb7dbbf708adc8006ec3325c5f96fdc2e9274ef22cb968eb57c7dc1a42043bc"
+      "sha256": "e5c3ed83034bf383dce924a58a9ddc9069f77d37479b7f3b2801808aa1bbdbea"
     }
   },
-  "sig": "MEUCIQDXWJ1KKVcJh7i6rQRU2f7dAsKLi0sv+78I3r9UtDVfPQIgHo6NaEJ7hoyNyT518WnjdxqbmjmUuoO+j0EJ5tYY/fs="
+  "sig": "MEYCIQCmHvrp98Xd+6Aa+vRDIUNtNEWk9ezzJqT+K5tU+cgtpAIhAJnZCvqB3vo8gRAdek8MmHtsNNc3v2wwIrMz1nAUdTBY"
 }
