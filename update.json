@@ -2,22 +2,25 @@
   "payload": {
     "schema": 1,
     "product": "libretv-tv",
-    "version": "5.8.13",
-    "versionCode": 86,
-    "publishedAt": "2026-12-27",
+    "version": "5.8.14",
+    "versionCode": 87,
+    "publishedAt": "2027-01-02",
     "notes": [
-      "修复搜索结果卡片海报变成一条超长竖条的问题：海报容器被设成按内容撑高，横版图（如《疾风劲草》720P 横幅）按原始像素高度把整张卡片拉得老长还裁掉大半；现改为固定卡片尺寸。",
-      "横版海报/剧照不再 CENTER_CROP 裁成竖条，改为完整居中显示留黑边；竖版海报保持原样铺满。"
+      "点播源导入页的输入框修好了：遥控器能选中（焦点带蓝色描边），选中/按确认会自动调起电视输入法，输入完按下键切到按钮，不再「选不中、打不出字」。",
+      "解决看片卡顿（重点）：默认渲染方式由 TextureView 改为 SurfaceView（省掉每帧 GPU 拷贝，低配盒子 540p 也能流畅）；ExoPlayer 缓冲由 90s/180s 降到 30s/60s，避免低内存电视内存抖动；本机代理拉分片改为复用远端连接（不再每个分片重新握手，高延迟源吞吐明显提升）。",
+      "卡顿自动自愈：画面卡住 6 秒时，若走的是本机代理会自动改直连重试，不行再重载，再不行自动换下一条线路；并在日志里记录 STALL 的诊断信息（核心/解码/渲染/是否走代理/重试次数）。",
+      "连续快进后弹幕卡住修好了：快进/快退/续播时立即让弹幕重新对齐当前位置；弹幕渲染改为约 30fps 上限并加异常自保，单帧出错也不会让弹幕永久停住（日志里能看到）。",
+      "说明：卡顿不是「用户多了」造成服务器排队——聚影没有中转服务器，视频直连你导入的采集站/CDN；只有采集站自身限速或晚高峰变慢才会全源都慢，新版会自动直连/换线路兜底。"
     ],
     "apk": {
       "name": "Juying-TV.apk",
       "urls": [
         "https://libretv-tv-update.app.workbuddy.host/Juying-TV.apk?sharecode=OLML2JICF6",
-        "https://github.com/Jwang0824/libretv-tv/releases/download/v5.8.13/Juying-TV.apk"
+        "https://github.com/Jwang0824/libretv-tv/releases/download/v5.8.14/Juying-TV.apk"
       ],
       "size": 6264114,
-      "sha256": "e5c3ed83034bf383dce924a58a9ddc9069f77d37479b7f3b2801808aa1bbdbea"
+      "sha256": "e38d12d166e90766797a0251c7f287e2a6fa655e58fc338fb8ed4cb891f29ce4"
     }
   },
-  "sig": "MEYCIQCmHvrp98Xd+6Aa+vRDIUNtNEWk9ezzJqT+K5tU+cgtpAIhAJnZCvqB3vo8gRAdek8MmHtsNNc3v2wwIrMz1nAUdTBY"
+  "sig": "MEUCIAI1uymH3c42IZEIsC8/41aJfQm9+ehZ0MGs0QjwqsoIAiEAmQfYvD27j2FBLS2L7M7xd+ltDOaewuw7LJNfj4xyM8M="
 }
