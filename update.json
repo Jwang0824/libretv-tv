@@ -2,21 +2,23 @@
   "payload": {
     "schema": 1,
     "product": "libretv-tv",
-    "version": "5.8.15",
-    "versionCode": 88,
+    "version": "5.8.16",
+    "versionCode": 89,
     "publishedAt": "2027-01-02",
     "notes": [
-      "修复自动更新后「装完还显示 5.8.13、每次都提示更新」：旧版把版本号写死在代码里（5.8.13/86），安装包已是 5.8.14/87 但界面与更新检测仍按旧号算。现在启动时从系统读取已安装包的真实版本号（versionName/versionCode），界面显示、更新比较、忽略版本都以真实安装包为准，不会再出现装完新版本还提示升级。"
+      "针对 1080P 源在 Surface 渲染下运动画面发花：SurfaceView 的 Surface 缓冲固定为视频原始分辨率（如 1920×1080），不再让解码器按电视盒子 UI 分辨率（常见 720p）先缩小再由合成器拉大造成二次缩放；修复前 720p 源刚好 1:1，所以看着比 1080p 还好。",
+      "1080P 发花/掉帧兜底：新增 ExoPlayer 解码器与掉帧诊断日志（DECODER / VFORMAT / DROP），8 秒内掉帧超过 45 帧时自动切到 IJK 硬解内核重播本集（每次启动只自动切一次，也可在播放面板手动换核心）；首帧日志会带 screen= 真实显示分辨率。",
+      "关于 Texture 渲染发灰：那是电视 GPU 把视频当普通纹理做 YUV→RGB 时的色彩范围问题，不是清晰度问题；1080P 建议用默认 Surface。若个别电视 Surface 仍发花，可在 设置 → 播放与过滤 → 渲染方式 临时换 Texture，或换播放核心 IJK 试试。"
     ],
     "apk": {
       "name": "Juying-TV.apk",
       "urls": [
         "https://libretv-tv-update.app.workbuddy.host/Juying-TV.apk?sharecode=OLML2JICF6",
-        "https://github.com/Jwang0824/libretv-tv/releases/download/v5.8.15/Juying-TV.apk"
+        "https://github.com/Jwang0824/libretv-tv/releases/download/v5.8.16/Juying-TV.apk"
       ],
       "size": 6264114,
-      "sha256": "a827c300923d30e6b554c7e4ebb156a278e7f9a73dc42a1bcf18a8c74ec5557d"
+      "sha256": "253f242cddc9c968f6c5d868852e96cc56dd0935bdcc4eb3fedf33c1a7a99fc9"
     }
   },
-  "sig": "MEYCIQCxB4RhfrpG8bgw0dXQnkKyHt4K56aDMRle+4fBVg59KgIhANhvFoy71Z4eFGY7IYTvFRuz14+AnZRI5+OmyYjZPTv7"
+  "sig": "MEUCIFFaOhgQaYP8n556ZPesJb3cllRm+2c/uD2dE/f0IXHaAiEAqwPzX0NbcfHGzSdwtoKvS+aWJakD7Ud3cFztrTuw2Jo="
 }
