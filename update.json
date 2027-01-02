@@ -2,25 +2,21 @@
   "payload": {
     "schema": 1,
     "product": "libretv-tv",
-    "version": "5.8.14",
-    "versionCode": 87,
+    "version": "5.8.15",
+    "versionCode": 88,
     "publishedAt": "2027-01-02",
     "notes": [
-      "点播源导入页的输入框修好了：遥控器能选中（焦点带蓝色描边），选中/按确认会自动调起电视输入法，输入完按下键切到按钮，不再「选不中、打不出字」。",
-      "解决看片卡顿（重点）：默认渲染方式由 TextureView 改为 SurfaceView（省掉每帧 GPU 拷贝，低配盒子 540p 也能流畅）；ExoPlayer 缓冲由 90s/180s 降到 30s/60s，避免低内存电视内存抖动；本机代理拉分片改为复用远端连接（不再每个分片重新握手，高延迟源吞吐明显提升）。",
-      "卡顿自动自愈：画面卡住 6 秒时，若走的是本机代理会自动改直连重试，不行再重载，再不行自动换下一条线路；并在日志里记录 STALL 的诊断信息（核心/解码/渲染/是否走代理/重试次数）。",
-      "连续快进后弹幕卡住修好了：快进/快退/续播时立即让弹幕重新对齐当前位置；弹幕渲染改为约 30fps 上限并加异常自保，单帧出错也不会让弹幕永久停住（日志里能看到）。",
-      "说明：卡顿不是「用户多了」造成服务器排队——聚影没有中转服务器，视频直连你导入的采集站/CDN；只有采集站自身限速或晚高峰变慢才会全源都慢，新版会自动直连/换线路兜底。"
+      "修复自动更新后「装完还显示 5.8.13、每次都提示更新」：旧版把版本号写死在代码里（5.8.13/86），安装包已是 5.8.14/87 但界面与更新检测仍按旧号算。现在启动时从系统读取已安装包的真实版本号（versionName/versionCode），界面显示、更新比较、忽略版本都以真实安装包为准，不会再出现装完新版本还提示升级。"
     ],
     "apk": {
       "name": "Juying-TV.apk",
       "urls": [
         "https://libretv-tv-update.app.workbuddy.host/Juying-TV.apk?sharecode=OLML2JICF6",
-        "https://github.com/Jwang0824/libretv-tv/releases/download/v5.8.14/Juying-TV.apk"
+        "https://github.com/Jwang0824/libretv-tv/releases/download/v5.8.15/Juying-TV.apk"
       ],
       "size": 6264114,
-      "sha256": "4962ec8070b8b753a2f06773b6e71227c95167b6f76396484619cfdd11c7183e"
+      "sha256": "a827c300923d30e6b554c7e4ebb156a278e7f9a73dc42a1bcf18a8c74ec5557d"
     }
   },
-  "sig": "MEQCIGfKzZbNkGNriLayeDKDdxIbCkV6bBKDOzYTEzEwcT7mAiBKhk4GBWloBuKxf0BAmH3Dyl1VIsNTMA/tvIFL2xjcdA=="
+  "sig": "MEYCIQCxB4RhfrpG8bgw0dXQnkKyHt4K56aDMRle+4fBVg59KgIhANhvFoy71Z4eFGY7IYTvFRuz14+AnZRI5+OmyYjZPTv7"
 }
