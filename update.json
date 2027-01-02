@@ -2,23 +2,24 @@
   "payload": {
     "schema": 1,
     "product": "libretv-tv",
-    "version": "5.8.16",
-    "versionCode": 89,
+    "version": "5.8.17",
+    "versionCode": 90,
     "publishedAt": "2027-01-02",
     "notes": [
-      "针对 1080P 源在 Surface 渲染下运动画面发花：SurfaceView 的 Surface 缓冲固定为视频原始分辨率（如 1920×1080），不再让解码器按电视盒子 UI 分辨率（常见 720p）先缩小再由合成器拉大造成二次缩放；修复前 720p 源刚好 1:1，所以看着比 1080p 还好。",
-      "1080P 发花/掉帧兜底：新增 ExoPlayer 解码器与掉帧诊断日志（DECODER / VFORMAT / DROP），8 秒内掉帧超过 45 帧时自动切到 IJK 硬解内核重播本集（每次启动只自动切一次，也可在播放面板手动换核心）；首帧日志会带 screen= 真实显示分辨率。",
-      "关于 Texture 渲染发灰：那是电视 GPU 把视频当普通纹理做 YUV→RGB 时的色彩范围问题，不是清晰度问题；1080P 建议用默认 Surface。若个别电视 Surface 仍发花，可在 设置 → 播放与过滤 → 渲染方式 临时换 Texture，或换播放核心 IJK 试试。"
+      "1080P 动态画面发花先分清「源本身码率低」还是「解码/渲染问题」：新增实测码率统计——按每个 HLS 分片的真实字节数与时长计算平均码率，播放中按↓调出信息面板会显示「1080P · 实测码率约 X.X Mbps」，日志会记 RATE/LOWRATE。",
+      "若实测 1080P 平均码率低于 2.6 Mbps：弹一次长提示「当前 1080P 片源码率偏低（约 X.X Mbps），动作快的画面会发花——这是片源压缩问题，建议换条线路或换源」。低码率 1080P 在快速运动时必然出现大块马赛克（720P 反而可能更干净），客户端无法凭空补出细节。",
+      "若码率正常（≥3 Mbps）仍发花或掉帧严重：5.8.16 起 8 秒掉帧超过 45 帧会自动切 IJK 硬解重播本集；也可以按↓在播放面板手动把核心从 EXO 换成 IJK 对比。请把日志里 DECODER / VFORMAT / DROP / RATE / PREPARED 几行发给作者，能直接定位是哪个解码器、什么编码、多少码率。",
+      "同时保留 5.8.16 的修复：Surface 缓冲固定视频原生分辨率；首次播放日志 PREPARED 会带 screen=电视盒子 UI 分辨率。"
     ],
     "apk": {
       "name": "Juying-TV.apk",
       "urls": [
         "https://libretv-tv-update.app.workbuddy.host/Juying-TV.apk?sharecode=OLML2JICF6",
-        "https://github.com/Jwang0824/libretv-tv/releases/download/v5.8.16/Juying-TV.apk"
+        "https://github.com/Jwang0824/libretv-tv/releases/download/v5.8.17/Juying-TV.apk"
       ],
-      "size": 6264114,
-      "sha256": "253f242cddc9c968f6c5d868852e96cc56dd0935bdcc4eb3fedf33c1a7a99fc9"
+      "size": 6268210,
+      "sha256": "773b6889df1ff57c87611fa6d4b8194adf282980675f6473a8bf73ccd227475b"
     }
   },
-  "sig": "MEUCIFFaOhgQaYP8n556ZPesJb3cllRm+2c/uD2dE/f0IXHaAiEAqwPzX0NbcfHGzSdwtoKvS+aWJakD7Ud3cFztrTuw2Jo="
+  "sig": "MEUCIQCYWH6qgkKN5JGSPN+t8bxZC9VRMe+WaY9aqtY8CMes8QIgScD58wMdpDVRyIR5JmxOnOakw56i1QQPOZHbipLIOcs="
 }
